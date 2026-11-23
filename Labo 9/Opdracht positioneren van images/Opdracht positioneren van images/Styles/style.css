@@ -1,0 +1,16 @@
+article{
+    margin: 10px;
+    border: 1px solid black;
+}
+p{
+    font-size: 1.25em;
+}
+p > img{
+    margin: 10px;
+}
+article:nth-child(even) img{
+    float: right;
+}
+article:nth-child(odd) img{
+    float: left;
+}
