@@ -1299,19 +1299,6 @@
         };
     }
 
-    // 5x klikken op het VIVES-label
-    var klikken = 0, klikTimer;
-    document.querySelector('.school').addEventListener('click', function () {
-        klikken++;
-        clearTimeout(klikTimer);
-        klikTimer = setTimeout(function () { klikken = 0; }, 1500);
-        if (klikken >= 5) {
-            klikken = 0;
-            codeRegen();
-            toast('Build succeeded: 0 errors, 42 warnings \uD83D\uDE05');
-        }
-    });
-
     // Toetsen: sneltoetsen, Konami-code en woorden intypen
     var konami = ['ArrowUp', 'ArrowUp', 'ArrowDown', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'ArrowLeft', 'ArrowRight', 'b', 'a'];
     var konamiPos = 0, buffer = '';
