@@ -1,12 +1,19 @@
+body{
+    font-family: Arial, sans-serif;
+}
 article{
-    margin: 10px;
+    margin: 10px 10px 0 10px;
     border: 1px solid black;
+    padding: 10px;
+    float: left;
 }
 p{
     font-size: 1.25em;
 }
 p > img{
     margin: 10px;
+    width: 160px;
+    height: auto;
 }
 article:nth-child(even) img{
     float: right;
