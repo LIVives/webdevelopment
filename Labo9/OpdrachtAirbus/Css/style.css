@@ -81,7 +81,7 @@ section{
 .gallery .foto{
     background-color: white;
     padding: 5px;
-    border: 5px dotted #999999;
+    border: 3px dotted #999999;
 }
 .gallery .foto img{
     display: block;

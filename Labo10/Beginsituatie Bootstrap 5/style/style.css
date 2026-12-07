@@ -1,0 +1,32 @@
+body {
+    margin: 0;
+    box-sizing: border-box;
+}
+.rij{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0;
+    background-color: white;
+}
+.box{
+    background: #dbdee5;
+    min-height: 120px;
+    height: 250px;
+    margin-bottom: 12px;
+    padding: 10px;
+    margin-left: 5px;
+    margin-right: 5px;
+}
+.rij > div:nth-child(even) .box {
+    background: #aab0b8;
+}
+@media screen and (min-width: 768px){
+    .oef2 .rij > div {
+        width: 50%;
+    }
+}
+@media screen and (min-width: 992px){
+    .oef2 .rij > div {
+        width: 25%;
+    }
+}

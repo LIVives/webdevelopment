@@ -5,7 +5,7 @@ body{
 
 }
 section > header{
-    background-image: url("../Opgave nature blog/header.jpg");
+    background-image: url("../../../Labo7/Opgave nature blog/header.jpg");
     height: 80px;
 }
 section > header > h1{
