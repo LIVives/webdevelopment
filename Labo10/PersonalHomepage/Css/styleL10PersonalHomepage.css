@@ -5,7 +5,6 @@ body {
     background-repeat: no-repeat;
     background-position: right center;
     background-size: 55% auto;
-    padding: 0 30%;
     text-align: center;
     margin: 0;
 }
@@ -13,6 +12,13 @@ body {
 h1 {
     font-size: 50px;
     padding-bottom: 0;
+}
+
+h2 + img {
+    height: 250px;
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
 }
 
 ul {
@@ -45,21 +51,17 @@ li > a:hover {
     color: #eb452f;
     text-decoration: underline;
 }
-@media screen and (min-width: 768px) {
-    .interesses li {
-        display: inline-block;
-        width: 30%;
-        vertical-align: top;
-    }
 
-    .interesses img {
-        width: 100%;
-    }
+/* Interesses: afbeeldingen schalen mee met hun kolom */
+.row img {
+    max-width: 100%;
+    height: auto;
 }
 
+/* Tablet (768px t.e.m. 991px) */
 @media screen and (min-width: 768px) and (max-width: 991px) {
     body {
-        padding: 0 15%;
+        background-position: right bottom;
         background-size: 70% auto;
     }
 
@@ -68,9 +70,10 @@ li > a:hover {
     }
 }
 
+/* Smartphone (< 768px) */
 @media screen and (max-width: 767px) {
     body {
-        padding: 0 5%;
+        background-position: center bottom;
         background-size: 100% auto;
     }
 
